@@ -2,7 +2,7 @@ IWAI (Interacting with an Image) este un instrument Web ce permite utilizatorulu
 
  * Secțiunea **Add Comments** oferă utilizatorului posibilitatea de a lăsa păreri/sugestii asupra unui anumit obiect.Putem vedea comentariile lăsate la fiecare obiect sau toate comentariile lăsate în general. Acestea vor apărea cu numele utilizatorului,mesajul și data la care au fost oferite. 
 
-
+![Sectiunea Add Comments](https://s7.postimg.org/k9wc1seuj/Screen_Shot_2017-11-27_at_22.31.05.png)
   
  * În secțiunea **Properties** putem modifica caracteristicile unei poze, adăugând efecte și modificând intensitatea acestor efecte.Momentan avem 3 efecte din care se poate alege:_Grayscale, Blur, Sepia._ 
 
