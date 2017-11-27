@@ -1,1 +1,1 @@
-Welcome to the ClientWebProject wiki!
+[Team](https://github.com/Revox1/ClientWebProject/wiki/Team)
