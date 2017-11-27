@@ -10,3 +10,5 @@ IWAI (Interacting with an Image) este un instrument Web ce permite utilizatorulu
 
   
  * În zona **Canvas** putem desena,adăuga forme pe anumite imagini găsite în pagina web deschisă.Formele pot fi modificate dintr-un selector.De asemenea, putem defini unele zone specifice peste o imagine și să asociem acestea cu o adresă URL la care utilizatorul poate avea acces. 
+
+![Sectiunea Canvas](https://s7.postimg.org/ygc2x3xgb/Screen_Shot_2017-11-27_at_22.32.12.png)
