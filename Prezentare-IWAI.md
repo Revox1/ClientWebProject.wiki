@@ -8,7 +8,7 @@
   
  * În secțiunea **Properties** putem modifica caracteristicile unei poze, adăugând efecte și modificând intensitatea acestor efecte.Momentan avem 3 efecte din care se poate alege:_Grayscale, Blur, Sepia._ 
 
-![Sectiunea Properties](https://s7.postimg.org/9916wu76z/Screen_Shot_2017-11-27_at_00.32.11.png)
+![Sectiunea Properties](https://s7.postimg.org/fqk3gc9uj/Screen_Shot_2017-11-27_at_22.50.24.png)
 
   
  * În zona **Canvas** putem desena,adăuga forme pe anumite imagini găsite în pagina web deschisă.Formele pot fi modificate dintr-un selector.De asemenea, putem defini unele zone specifice peste o imagine și să asociem acestea cu o adresă URL la care utilizatorul poate avea acces. 
