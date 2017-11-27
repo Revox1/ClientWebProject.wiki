@@ -1,7 +1,12 @@
 IWAI (Interacting with an Image) este un instrument Web ce permite utilizatorului să definească anumite acțiuni asupra imaginilor de pe orice site:
 
  * Secțiunea **Add Comments** oferă utilizatorului posibilitatea de a lăsa păreri/sugestii asupra unui anumit obiect.Putem vedea comentariile lăsate la fiecare obiect sau toate comentariile lăsate în general. Acestea vor apărea cu numele utilizatorului,mesajul și data la care au fost oferite. 
+
+
   
  * În secțiunea **Properties** putem modifica caracteristicile unei poze, adăugând efecte și modificând intensitatea acestor efecte.Momentan avem 3 efecte din care se poate alege:_Grayscale, Blur, Sepia._ 
+
+![Sectiunea Properties](https://postimg.org/image/3kuw5y2uf/)
+
   
  * În zona **Canvas** putem desena,adăuga forme pe anumite imagini găsite în pagina web deschisă.Formele pot fi modificate dintr-un selector.De asemenea, putem defini unele zone specifice peste o imagine și să asociem acestea cu o adresă URL la care utilizatorul poate avea acces. 
