@@ -1,1 +1,1 @@
-![](http://tinypic.com/r/sypatl/9)
+![](https://ibb.co/eg1F7m)
