@@ -1,4 +1,4 @@
-IWAI (Interacting with an Image) este un instrument Web ce permite utilizatorului să definească anumite acțiuni asupra imaginilor de pe orice site:
+### **IWAI **(_Interacting with an Image_) este un instrument Web ce permite utilizatorului să definească anumite acțiuni asupra imaginilor de pe orice site:
 
 ![home](https://s7.postimg.org/xtd67f88b/Screen_Shot_2017-11-27_at_22.46.23.png)
 
