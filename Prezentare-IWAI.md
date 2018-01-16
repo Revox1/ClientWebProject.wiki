@@ -2,6 +2,7 @@
 
 ![home](https://s7.postimg.org/xtd67f88b/Screen_Shot_2017-11-27_at_22.46.23.png)
 
+[Video](https://vimeo.com/251277612)
  * Secțiunea **Add Comments** oferă utilizatorului posibilitatea de a lăsa păreri/sugestii asupra unui anumit obiect.Putem vedea comentariile lăsate la fiecare obiect sau toate comentariile lăsate în general. Acestea vor apărea cu numele utilizatorului,mesajul și data la care au fost oferite.Vor putea fi adaugate doar comentarii la shape-uri deja "shared"/globale.
 
 ![Sectiunea Add Comments](https://s7.postimg.org/k9wc1seuj/Screen_Shot_2017-11-27_at_22.31.05.png)
