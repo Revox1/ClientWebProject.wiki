@@ -1,0 +1,3 @@
+* Aplicatia are o structura simpla.Ea este impartita in popup,popover si modal cu 3 tab-uri.In afara de popover care are pagina de html proprie celelalte elemente au fost create in pagina cu "shadow-root" pentru a nu interactiona cu pagina.
+* Fiecare din membrii echipei este responsabil de cate un tab ,avand obligatia sa implementeze functionalitatea si sa rezolve bug-uri.
+* Pentru baza de date s-a folosit firebase atat pt autentificare cat si stocare.Restul aplicatiei a fost scrisa in pur javascript ,css,html.
